@@ -211,6 +211,21 @@ details p { margin: 8px 0 0; font-size: .9375rem; color: var(--text); }
 .more-pubs[open] > summary::before { content: "−"; }
 .more-pubs > summary:hover { border-color: var(--accent); }
 .more-pubs[open] > summary { margin-bottom: 18px; }
+.publication-tabs {
+  display: flex; flex-wrap: wrap; gap: 6px;
+  width: fit-content; max-width: 100%; margin-bottom: 20px; padding: 4px;
+  border: 1px solid var(--border); border-radius: 999px; background: var(--surface);
+}
+.publication-tabs button {
+  display: inline-flex; align-items: center; gap: 8px;
+  border: 0; border-radius: 999px; padding: 8px 14px;
+  background: transparent; color: var(--muted); font: inherit; font-size: .9375rem;
+  font-weight: 500; cursor: pointer;
+}
+.publication-tabs button:hover { color: var(--text); }
+.publication-tabs button[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+.tab-count { font-size: .8125rem; font-variant-numeric: tabular-nums; }
+.pub-panel-heading { font-size: 1rem; margin: 20px 0 12px; }
 .pub-compact { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
 .pub-compact li { color: var(--muted); font-size: .9375rem; padding-left: 14px; border-left: 2px solid var(--border); }
 .pub-compact .t { display: block; color: var(--text); font-weight: 600; }

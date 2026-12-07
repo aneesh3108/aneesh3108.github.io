@@ -120,9 +120,11 @@
       <ul class="news">
         <li><time>Dec 2026</time><p><a href="papers/SPIE_2027__Multi_Swift.pdf">Exploring the efficiency of foundation models for head and neck cancer segmentation</a>, which benchmarks CT-pretrained transformers against nnU-Net on PET/CT, accepted at <strong>SPIE Medical Imaging 2027</strong>.</p></li>
         <li><time>Oct 2026</time><p>New preprint: <a href="https://arxiv.org/abs/2610.19189">Adaptive computation with conformal certification</a>, uncertainty-aware sparse inference with risk guarantees for large scientific images.</p></li>
+        <li><time>Oct 2026</time><p>Our <a href="https://doi.org/10.1088/2057-1976/aeaf5c">external evaluation of automated lung tumor and esophagus segmentation on CBCT</a> is published in <strong>Biomedical Physics &amp; Engineering Express</strong>.</p></li>
         <li><time>Aug 2026</time><p>Joined <strong>AstraZeneca</strong> in Boston as a Senior AI Scientist in Computational Radiology.</p></li>
         <li><time>Aug 2026</time><p><a href="https://arxiv.org/abs/2608.27178">SWIFT</a>, parameter-efficient CT-to-MRI transfer for rectal cancer segmentation, accepted at the <strong>MICCAI 2026 MIART workshop</strong>; <a href="https://github.com/The-Veeraraghavan-Lab/RectalTxSeg">code</a> is out.</p></li>
         <li><time>Aug 2026</time><p>Tumor-aware augmentation for CT-to-MRI transfer accepted to <strong>Biomedical Signal Processing and Control</strong>; <a href="https://github.com/The-Veeraraghavan-Lab/RectalTxSeg">code</a> is out.</p></li>
+        <li><time>Jun 2026</time><p>New preprint: <a href="https://doi.org/10.21203/rs.3.rs-9480032/v1">MHub.ai</a>, an open-source platform for reproducible execution and comparison of medical imaging AI models.</p></li>
         <li><time>May 2026</time><p>New preprint: <a href="https://arxiv.org/abs/2605.12855">TREX</a> predicts rectal cancer regrowth from longitudinal endoscopy, matching attending surgeons' accuracy.</p></li>
         <li><time>Apr 2026</time><p><a href="https://openreview.net/forum?id=XmjYlBxFxn">RF-Deep</a> accepted to <strong>TMLR</strong>; <a href="https://github.com/aneesh3108/RF-Deep">code</a> is out.</p></li>
       </ul>
@@ -151,9 +153,10 @@
     </section>
 
     <!-- ===================== Publications =====================
-         Peer-reviewed / accepted work only; preprints go in News.
+         Selected cards highlight accepted / peer-reviewed work.
+         The compact lists separate publications (including labeled preprints) from abstracts.
          Selected papers are cards; copy an <article class="pub"> block to add one.
-         Everything else goes in the compact list below, newest first. -->
+         Keep each compact list newest first, with Publications selected by default. -->
     <section id="publications" class="container section">
       <div class="section-head">
         <h2>Selected publications</h2>
@@ -170,7 +173,7 @@
             <p class="venue">Transactions on Machine Learning Research (TMLR), 2026</p>
             <p class="pub-links"><a href="https://arxiv.org/abs/2512.08216">arXiv</a><a href="https://openreview.net/forum?id=XmjYlBxFxn">Publication</a><a href="https://github.com/aneesh3108/RF-Deep">Code</a></p>
             <details><summary>Summary</summary>
-              <p>RF-Deep is a lightweight, plug-and-play OOD detector that improves the safety of automated tumor segmentation from 3D CT. It trains random forests on hierarchical deep features from the segmentation model's own backbone, with no changes to the model, to flag imaging outliers. Across 1,916 scans it outperformed existing methods, exceeding 93.5 AUROC on two near-OOD datasets and reaching 99.0 AUROC on two far-OOD datasets.</p>
+              <p>RF-Deep flags out-of-distribution scans using random forests trained on tumor-anchored features from a frozen segmentation backbone, with as few as 40 labeled training scans. Evaluated on 2,232 CT volumes, it achieved AUROC above 93 on near-OOD datasets and above 99 on far-OOD datasets, with AUROC above 94 on two blinded validation datasets.</p>
             </details>
           </div>
         </article>
@@ -181,7 +184,7 @@
             <h3>Tumor-aware augmentation with task-guided attention analysis improves rectal cancer segmentation from magnetic resonance images</h3>
             <p class="authors"><b>Aneesh Rangnekar</b>, Joao Miranda, Natally Horvat, Stephanie Chahwan, Samir Alrayess, Aditya Apte, Aditi Iyer, Eve LoCastro, Revathi Ravella, Marc Gollub, Iva Petkovska, Jesse Joshua Smith, Paul Romesser, Julio Garcia-Aguilar, <a href="https://www.mskcc.org/profile/harini-veeraraghavan">Harini Veeraraghavan</a>, Joseph Deasy</p>
             <p class="venue">Biomedical Signal Processing and Control, 2026</p>
-            <p class="pub-links"><a href="https://arxiv.org/abs/2605.05522">arXiv</a><a href="https://github.com/The-Veeraraghavan-Lab/RectalTxSeg">Code</a></p>
+            <p class="pub-links"><a href="https://arxiv.org/abs/2605.05522">arXiv</a><a href="https://doi.org/10.1016/j.bspc.2026.111229">Publication</a><a href="https://github.com/The-Veeraraghavan-Lab/RectalTxSeg">Code</a></p>
             <details><summary>Summary</summary>
               <p>We identified two interacting failure modes when CT-pretrained transformers are transferred to MRI rectal cancer segmentation: wasted tokens from zero-padding and ineffective feature adaptation. Tumor-aware augmentation and anisotropic cropping fixed both, reaching 91.1% detection with SMIT, 88.7% with Swin UNETR, and 90.3% with VoCo on 247 test cases.</p>
             </details>
@@ -220,7 +223,7 @@
             <h3>Transformer-based cardiac substructure segmentation from contrast and non-contrast computed tomography for radiotherapy planning</h3>
             <p class="authors"><b>Aneesh Rangnekar</b>, Nikhil Mankuzhy, Jonas Willmann, Chloe Choi, <a href="https://www.mskcc.org/cancer-care/doctors/abraham-wu">Abraham Wu</a>, <a href="https://www.mskcc.org/profile/maria-thor">Maria Thor</a>, Andreas Rimner, <a href="https://www.mskcc.org/profile/harini-veeraraghavan">Harini Veeraraghavan</a></p>
             <p class="venue">Physics and Imaging in Radiation Oncology, 2026</p>
-            <p class="pub-links"><a href="https://arxiv.org/abs/2505.10855">arXiv</a></p>
+            <p class="pub-links"><a href="https://arxiv.org/abs/2505.10855">arXiv</a><a href="https://doi.org/10.1016/j.phro.2026.101011">Publication</a></p>
             <details><summary>Summary</summary>
               <p>A pretrained transformer with a convolutional decoder, fine-tuned with a balanced mix of contrast and non-contrast CTs, approached full-data performance with 64% fewer training scans, generalized from lung to breast cancer patients better than nnU-Net, and produced dose metrics equivalent to manual delineations.</p>
             </details>
@@ -270,52 +273,106 @@
 
       <details class="more-pubs">
         <summary>All other publications</summary>
-        <ul class="pub-compact">
-          <li><a class="t" href="papers/SPIE_2027__Multi_Swift.pdf">Exploring the efficiency of foundation models for head and neck cancer segmentation</a>
-            S Zaman, <b>A Rangnekar</b>, N Lee, H Veeraraghavan · <em>SPIE Medical Imaging, 2027</em></li>
-          <li><a class="t" href="https://arxiv.org/abs/2512.03883">Dual cross-attention siamese transformer for rectal tumor regrowth assessment in watch-and-wait endoscopy</a>
+        <div class="publication-tabs" role="tablist" aria-label="Other publication types" hidden>
+          <button id="publications-tab" type="button" role="tab" aria-selected="true" aria-controls="other-publications" tabindex="0">Publications <span class="tab-count">31</span></button>
+          <button id="abstracts-tab" type="button" role="tab" aria-selected="false" aria-controls="other-abstracts" tabindex="-1">Abstracts <span class="tab-count">12</span></button>
+        </div>
+        <div id="other-publications" class="pub-panel" role="tabpanel" aria-labelledby="publications-tab" tabindex="0">
+          <h3 class="pub-panel-heading">Publications</h3>
+          <ul class="pub-compact">
+            <li><a class="t" href="papers/SPIE_2027__Multi_Swift.pdf">Exploring the efficiency of foundation models for head and neck cancer segmentation</a>
+            S Zaman, <b>A Rangnekar</b>, N Lee, H Veeraraghavan · <em>SPIE Medical Imaging, 2027 (accepted)</em></li>
+            <li><a class="t" href="https://arxiv.org/abs/2512.03883">Dual cross-attention siamese transformer for rectal tumor regrowth assessment in watch-and-wait endoscopy</a>
             J Tapias Gomez, D Kanata, <b>A Rangnekar</b>, C Lee, J Garcia-Aguilar, JJ Smith, H Veeraraghavan · <em>ISBI, 2026</em></li>
-          <li><a class="t" href="https://arxiv.org/abs/2508.19112">Random forest-based out-of-distribution detection for robust lung cancer segmentation</a>
+            <li><a class="t" href="https://arxiv.org/abs/2508.19112">Random forest-based out-of-distribution detection for robust lung cancer segmentation</a>
             <b>A Rangnekar</b>, H Veeraraghavan · <em>SPIE Medical Imaging, 2026</em></li>
-          <li><span class="t">External evaluation of a deep learning-based algorithm for automated lung tumor and esophagus segmentation on CBCT</span>
+            <li><a class="t" href="https://doi.org/10.1088/2057-1976/aeaf5c">External evaluation of a deep learning-based algorithm for automated lung tumor and esophagus segmentation on CBCT</a>
             Z Zhang, D Hobbis, J Jiang, <b>A Rangnekar</b>, CMS Choi, M Waters, et al. · <em>Biomedical Physics &amp; Engineering Express, 2026</em></li>
-          <li><span class="t">Topological data analysis visualization for interpretable assessment of AI contouring quality</span>
+            <li><a class="t" href="https://doi.org/10.1117/12.3087776">Topological data analysis visualization for interpretable assessment of AI contouring quality</a>
             CMS Choi, <b>A Rangnekar</b>, J Jiang, H Veeraraghavan · <em>SPIE Medical Imaging, 2026</em></li>
-          <li><span class="t">Out-of-domain data generalization using parallel-route coherent manifold-mixup for prostate cancer segmentation</span>
+            <li><a class="t" href="https://doi.org/10.1117/12.3088159">Out-of-domain data generalization using parallel-route coherent manifold-mixup for prostate cancer segmentation</a>
             J Simeth, <b>A Rangnekar</b>, V Brennan, S McBride, N Tyagi, H Veeraraghavan · <em>SPIE Medical Imaging, 2026</em></li>
-          <li><a class="t" href="papers/MIDL_2025__CoDistilled.pdf">Co-distilled attention guided masked image modeling with noisy teacher for self-supervised learning on medical images</a>
-            J Jiang, <b>A Rangnekar</b>, H Veeraraghavan · <em>MIDL, 2025</em></li>
-          <li><a class="t" href="https://www.spiedigitallibrary.org/conference-proceedings-of-spie/13409/1340914/Quantifying-uncertainty-in-lung-cancer-segmentation-with-foundation-models-applied/10.1117/12.3047709.short">Quantifying uncertainty in lung cancer segmentation with foundation models applied to mixed-domain datasets</a>
+            <li><a class="t" href="papers/MIDL_2025__CoDistilled.pdf">Co-distilled attention guided masked image modeling with noisy teacher for self-supervised learning on medical images</a>
+            J Jiang, <b>A Rangnekar</b>, H Veeraraghavan · <em>MIDL 2025; PMLR 301:679–694, 2026</em></li>
+            <li><a class="t" href="https://arxiv.org/abs/2610.19189">Adaptive computation with conformal certification</a>
+            S Zaman, <b>A Rangnekar</b>, N Lee, H Veeraraghavan · <em>Preprint, 2026</em></li>
+            <li><a class="t" href="https://doi.org/10.21203/rs.3.rs-9480032/v1">MHub.ai: A Standardized Platform for Reproducible AI Research in Medical Imaging</a>
+            L Nürnberg, D Bontempi, S Pai, et al. (including <b>A Rangnekar</b>) · <em>Research Square preprint, 2026</em></li>
+            <li><a class="t" href="https://arxiv.org/abs/2605.12855">Prediction of rectal cancer regrowth from longitudinal endoscopy</a>
+            J Tapias Gomez, D Kanata, <b>A Rangnekar</b>, C Lee, H Williams, H Thompson, JJ Smith, F Sanchez-Vega, MR Sabuncu, J Garcia-Aguilar, H Veeraraghavan · <em>Preprint, 2026</em></li>
+            <li><a class="t" href="https://www.spiedigitallibrary.org/conference-proceedings-of-spie/13409/1340914/Quantifying-uncertainty-in-lung-cancer-segmentation-with-foundation-models-applied/10.1117/12.3047709.short">Quantifying uncertainty in lung cancer segmentation with foundation models applied to mixed-domain datasets</a>
             <b>A Rangnekar</b>, N Nadkarni, J Jiang, H Veeraraghavan · <em>SPIE Medical Imaging, 2025</em></li>
-          <li><a class="t" href="https://arxiv.org/abs/2405.03762">Swin transformers are robust to distribution and concept drift in endoscopy-based longitudinal rectal cancer assessment</a>
+            <li><a class="t" href="https://arxiv.org/abs/2405.03762">Swin transformers are robust to distribution and concept drift in endoscopy-based longitudinal rectal cancer assessment</a>
             J Tapias Gomez, <b>A Rangnekar</b>, H Williams, H Thompson, J Garcia-Aguilar, JJ Smith, H Veeraraghavan · <em>SPIE Medical Imaging, 2025</em></li>
-          <li><span class="t">Assessing endoscopic response in locally advanced rectal cancer treated with total neoadjuvant therapy: Development and validation of a highly accurate convolutional neural network</span>
+            <li><span class="t">Assessing endoscopic response in locally advanced rectal cancer treated with total neoadjuvant therapy: Development and validation of a highly accurate convolutional neural network</span>
             H Williams, H Thompson, C Lee, <b>A Rangnekar</b>, J Tapias Gomez, M Widmar, et al. · <em>Annals of Surgical Oncology, 2024</em></li>
-          <li><a class="t" href="https://doi.org/10.1016/j.phro.2024.100655">Automatic segmentation for magnetic resonance imaging guided individual elective lymph node irradiation in head and neck cancer patients</a>
+            <li><a class="t" href="https://doi.org/10.1016/j.phro.2024.100655">Automatic segmentation for magnetic resonance imaging guided individual elective lymph node irradiation in head and neck cancer patients</a>
             FCJ Reinders, MHF Savenije, M de Ridder, M Maspero, PAH Doornaert, CHJ Terhaard, CPJ Raaijmakers, K Zakeri, NY Lee, E Aliotta, <b>A Rangnekar</b>, H Veeraraghavan, MEP Philippens · <em>Physics and Imaging in Radiation Oncology, 2024</em></li>
-          <li><span class="t">3D Swin transformer for partial medical auto segmentation</span>
+            <li><a class="t" href="https://link.springer.com/chapter/10.1007/978-3-031-52670-1_19">SpecAL: Towards active learning for semantic segmentation of hyperspectral imagery</a>
+            <b>A Rangnekar</b>, E Ientilucci, C Kanan, M Hoffman · <em>DDDAS 2022; proceedings published 2024</em></li>
+            <li><a class="t" href="https://arxiv.org/abs/2406.17666">Improving ovarian cancer segmentation accuracy with transformers through AI-guided labeling</a>
+            <b>A Rangnekar</b>, KM Boehm, EA Aherne, I Nikolovski, N Gangai, Y Liu, D Zamarin, KL Roche, SP Shah, Y Lakhman, H Veeraraghavan · <em>Preprint, 2024</em></li>
+            <li><a class="t" href="https://arxiv.org/abs/2310.01209">Self-distilled masked attention guided masked image modeling with noise regularized teacher (SMART) for medical image analysis</a>
+            J Jiang, <b>A Rangnekar</b>, CMS Choi, H Veeraraghavan · <em>Preprint, 2023; revised 2024</em></li>
+            <li><span class="t">3D Swin transformer for partial medical auto segmentation</span>
             <b>A Rangnekar</b>, J Jiang, H Veeraraghavan · <em>MICCAI FLARE Challenge, 2023</em></li>
-          <li><span class="t">DDDAS-based remote sensing</span>
+            <li><span class="t">DDDAS-based remote sensing</span>
             M Hoffman, <b>A Rangnekar</b>, Z Mulhollan, A Vodacek · <em>Handbook of Dynamic Data Driven Applications Systems, Vol. 2, 2023</em></li>
-          <li><a class="t" href="https://arxiv.org/abs/2210.08403">Semantic segmentation with active semi-supervised representation learning</a>
+            <li><a class="t" href="https://arxiv.org/abs/2210.08403">Semantic segmentation with active semi-supervised representation learning</a>
             <b>A Rangnekar</b>, C Kanan, M Hoffman · <em>BMVC, 2022</em></li>
-          <li><a class="t" href="https://openaccess.thecvf.com/content/CVPR2022W/PBVS/papers/Rangnekar_Semi-Supervised_Hyperspectral_Object_Detection_Challenge_Results_-_PBVS_2022_CVPRW_2022_paper.pdf">Semi-supervised hyperspectral object detection challenge results – PBVS 2022</a>
+            <li><a class="t" href="https://openaccess.thecvf.com/content/CVPR2022W/PBVS/papers/Rangnekar_Semi-Supervised_Hyperspectral_Object_Detection_Challenge_Results_-_PBVS_2022_CVPRW_2022_paper.pdf">Semi-supervised hyperspectral object detection challenge results – PBVS 2022</a>
             <b>A Rangnekar</b>, Z Mulhollan, A Vodacek, M Hoffman, A Sappa, E Blasch, et al. · <em>CVPR Workshops, 2022</em></li>
-          <li><a class="t" href="https://link.springer.com/chapter/10.1007/978-3-031-52670-1_19">SpecAL: Towards active learning for semantic segmentation of hyperspectral imagery</a>
-            <b>A Rangnekar</b>, E Ientilucci, C Kanan, M Hoffman · <em>DDDAS, 2022</em></li>
-          <li><span class="t">Fine-tuning for one-look regression vehicle counting in low-shot aerial datasets</span>
+            <li><a class="t" href="https://repository.rit.edu/theses/11347/">Learning representations in the hyperspectral domain in aerial imagery</a>
+            <b>Aneesh Rangnekar</b> · <em>Ph.D. dissertation, Rochester Institute of Technology, 2022</em></li>
+            <li><span class="t">Fine-tuning for one-look regression vehicle counting in low-shot aerial datasets</span>
             <b>A Rangnekar</b>, Y Yao, M Hoffman, A Divakaran · <em>ICPR, 2021</em></li>
-          <li><a class="t" href="https://link.springer.com/chapter/10.1007/978-3-030-61725-7_20">Uncertainty estimation for semantic segmentation of hyperspectral imagery</a>
+            <li><a class="t" href="https://link.springer.com/chapter/10.1007/978-3-030-61725-7_20">Uncertainty estimation for semantic segmentation of hyperspectral imagery</a>
             <b>A Rangnekar</b>, E Ientilucci, C Kanan, M Hoffman · <em>DDDAS, 2020</em></li>
-          <li><span class="t">Occlusion detection for dynamic adaptation</span>
+            <li><span class="t">Occlusion detection for dynamic adaptation</span>
             Z Mulhollan, <b>A Rangnekar</b>, A Vodacek, M Hoffman · <em>DDDAS, 2020</em></li>
-          <li><a class="t" href="https://arxiv.org/abs/2004.08228">Calibrated vehicle paint signatures for simulating hyperspectral imagery</a>
+            <li><a class="t" href="https://arxiv.org/abs/2004.08228">Calibrated vehicle paint signatures for simulating hyperspectral imagery</a>
             Z Mulhollan, <b>A Rangnekar</b>, T Bauch, M Hoffman, A Vodacek · <em>CVPR Workshops, 2020</em></li>
-          <li><a class="t" href="https://ieeexplore.ieee.org/document/8435971">Tracking in aerial hyperspectral videos using deep kernelized correlation filters</a>
+            <li><a class="t" href="https://www.climatechange.ai/papers/icml2019/43">Learning representations to predict landslide occurrences and detect illegal mining across multiple domains</a>
+            <b>A Rangnekar</b>, M Hoffman · <em>ICML Workshop on Climate Change: How Can AI Help?, Ideas Track, 2019</em></li>
+            <li><a class="t" href="https://ieeexplore.ieee.org/document/8435971">Tracking in aerial hyperspectral videos using deep kernelized correlation filters</a>
             B Uzkent, <b>A Rangnekar</b>, M Hoffman · <em>IEEE TGRS, 2018</em></li>
-          <li><a class="t" href="https://openaccess.thecvf.com/content_cvpr_2017_workshops/w3/papers/Uzkent_Aerial_Vehicle_Tracking_CVPR_2017_paper.pdf">Aerial vehicle tracking by adaptive fusion of hyperspectral likelihood maps</a>
+            <li><a class="t" href="https://patents.google.com/patent/US20180288281A1/en">Interpolating pixel values</a>
+            <b>A Rangnekar</b>, P Bauer, BM Bradburn, M Shaw, E Saber, S Moudgalya · <em>US patent application publication US20180288281A1, 2018</em></li>
+            <li><a class="t" href="https://openaccess.thecvf.com/content_cvpr_2017_workshops/w3/papers/Uzkent_Aerial_Vehicle_Tracking_CVPR_2017_paper.pdf">Aerial vehicle tracking by adaptive fusion of hyperspectral likelihood maps</a>
             B Uzkent, <b>A Rangnekar</b>, M Hoffman · <em>CVPR Workshops, 2017</em></li>
-        </ul>
+            <li><a class="t" href="https://arxiv.org/abs/1712.08690">Aerial spectral super-resolution using conditional adversarial networks</a>
+            <b>A Rangnekar</b>, N Mokashi, E Ientilucci, C Kanan, M Hoffman · <em>Preprint, 2017</em></li>
+          </ul>
+        </div>
+        <div id="other-abstracts" class="pub-panel" role="tabpanel" aria-labelledby="abstracts-tab" tabindex="0">
+          <h3 class="pub-panel-heading">Abstracts</h3>
+          <ul class="pub-compact">
+            <li><a class="t" href="https://doi.org/10.1016/S0167-8140(26)02976-2">Deep feature-based out-of-distribution detection improves safety of automated lung cancer tumor segmentation in radiotherapy workflows</a>
+            <b>A Rangnekar</b>, H Veeraraghavan · <em>ESTRO conference abstract 4734, Radiotherapy and Oncology, 2026</em></li>
+            <li><a class="t" href="https://doi.org/10.1016/S0167-8140(26)02977-4">Anisotropic resolution training improves transformer-based rectal tumor segmentation in oblique 3D MRI scans</a>
+            <b>A Rangnekar</b>, A Apte, E LoCastro, P Romessor, JJ Smith, J Garcia-Aguilar, J Deasy, H Veeraraghavan · <em>ESTRO conference abstract 4793, Radiotherapy and Oncology, 2026</em></li>
+            <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=2UtY2BIAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=2UtY2BIAAAAJ:e5wmG9Sq2KIC">Multimodal framework for predicting radiation-induced severe acute esophagitis in esophageal cancer: MO-130-BRC-2</a>
+            CMS Choi, J Jiang, <b>A Rangnekar</b>, N Mankuzhy, Y Cho, J Kim, A Rimner, et al. · <em>AAPM conference abstract, Medical Physics, 2025</em></li>
+            <li><a class="t" href="https://aapm.confex.com/aapm/2025am/mediafile/Handout/Paper17995/AAPM_Aneesh_Final.pdf">Foundation models with balanced data sampling enhance auto-segmentation for cardiac substructures</a>
+            <b>A Rangnekar</b>, N Mankuzhy, CMS Choi, A Wu, A Rimner, M Thor, H Veeraraghavan · <em>AAPM Annual Meeting, conference abstract/poster, 2025</em></li>
+            <li><a class="t" href="https://doi.org/10.1016/S0167-8140(25)01936-X">Zero-shot auto-segmentation of rectal cancer CTV for MRI-guided online adaptive radiotherapy prompted with pre-treatment delineations</a>
+            NF Silverio, A Couwenberg, <b>A Rangnekar</b>, H Veeraraghavan, T Janssen · <em>ESTRO conference abstract 3762, Radiotherapy and Oncology, 2025</em></li>
+            <li><a class="t" href="https://doi.org/10.1016/j.ijrobp.2024.07.1433">Balancing prevalence of contrast and non-contrast computed tomography examples in a limited set and training transformer-based great vessel segmentation</a>
+            <b>A Rangnekar</b>, NP Mankuzhy, M Thor, A Rimner, H Veeraraghavan · <em>ASTRO conference abstract 3429, International Journal of Radiation Oncology, Biology, Physics, 2024</em></li>
+            <li><a class="t" href="https://doi.org/10.1245/s10434-024-15480-w">ASO Visual Abstract: Assessing endoscopic response in locally advanced rectal cancer treated with total neoadjuvant therapy: Development and validation of a highly accurate convolutional neural network</a>
+            H Williams, HM Thompson, C Lee, <b>A Rangnekar</b>, J Tapias Gomez, M Widmar, et al. · <em>Annals of Surgical Oncology, visual abstract, 2024</em></li>
+            <li><a class="t" href="https://doi.org/10.1002/mp.17457">Robustness of pretrained transformers on lung cancer segmentation with computed tomography scans</a>
+            <b>A Rangnekar</b>, N Nadkarni, J Jiang, H Veeraraghavan · <em>AAPM Annual Meeting, conference abstract, 2024</em></li>
+            <li><a class="t" href="https://doi.org/10.1002/mp.17395">Enhancing Swin transformer with semantic attention for explainable prediction: A case study with lung cancer CT images</a>
+            <b>A Rangnekar</b>, J Jiang, H Veeraraghavan · <em>AAPM Annual Meeting, conference abstract, 2024</em></li>
+            <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=2UtY2BIAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=2UtY2BIAAAAJ:M3ejUd6NZC8C">Predicting endoscopic response among rectal cancer patients considered for watch and wait: Validating a highly accurate convolutional neural network against surgeon performance</a>
+            H Williams, <b>A Rangnekar</b>, HM Thompson, C Lee, J Tapias Gomez, H Veeraraghavan, J Garcia-Aguilar · <em>Annals of Surgical Oncology, conference abstract, 2024</em></li>
+            <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=2UtY2BIAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=2UtY2BIAAAAJ:QIV2ME_5wuYC">Organs at risk segmentations using foundational models</a>
+            J Jiang, <b>A Rangnekar</b>, SF Elguindi, LI Cervino, JM Moran, JO Deasy, H Veeraraghavan · <em>AAPM Annual Meeting, conference abstract, 2023</em></li>
+            <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=2UtY2BIAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=2UtY2BIAAAAJ:UebtZRa9Y70C">Hyperspectral camera characterization of system spectral radiance error for spectral identification of reflective objects using aerial imagery</a>
+            Z Mulhollan, D McKeown, <b>A Rangnekar</b>, A Vodacek, M Hoffman · <em>AGU Fall Meeting, conference abstract A55P-1621, 2021</em></li>
+          </ul>
+        </div>
       </details>
     </section>
 
@@ -373,12 +430,44 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p>© 2026 Aneesh Rangnekar · Last updated October 2026</p>
+      <p>© 2026 Aneesh Rangnekar · Last updated December 2026</p>
       <p>Originally based on <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron's template</a>.</p>
     </div>
   </footer>
 
   <script>
+    // Enhance the complete lists into keyboard-accessible tabs.
+    // Both lists remain readable when JavaScript is unavailable.
+    var publicationTabs = document.querySelector('.publication-tabs');
+    var publicationButtons = Array.from(publicationTabs.querySelectorAll('[role="tab"]'));
+    function selectPublicationTab(selected) {
+      publicationButtons.forEach(function (button) {
+        var active = button === selected;
+        button.setAttribute('aria-selected', String(active));
+        button.tabIndex = active ? 0 : -1;
+        document.getElementById(button.getAttribute('aria-controls')).hidden = !active;
+      });
+    }
+    publicationButtons.forEach(function (button, index) {
+      var panel = document.getElementById(button.getAttribute('aria-controls'));
+      button.querySelector('.tab-count').textContent = panel.querySelectorAll('.pub-compact > li').length;
+      button.addEventListener('click', function () { selectPublicationTab(button); });
+      button.addEventListener('keydown', function (event) {
+        var next;
+        if (event.key === 'ArrowRight') next = (index + 1) % publicationButtons.length;
+        else if (event.key === 'ArrowLeft') next = (index - 1 + publicationButtons.length) % publicationButtons.length;
+        else if (event.key === 'Home') next = 0;
+        else if (event.key === 'End') next = publicationButtons.length - 1;
+        else return;
+        event.preventDefault();
+        selectPublicationTab(publicationButtons[next]);
+        publicationButtons[next].focus();
+      });
+    });
+    selectPublicationTab(publicationButtons[0]);
+    document.querySelectorAll('.pub-panel-heading').forEach(function (heading) { heading.hidden = true; });
+    publicationTabs.hidden = false;
+
     // Show the name in the header only once the page heading has scrolled out of view
     var header = document.querySelector('.site-header');
     if ('IntersectionObserver' in window) {
